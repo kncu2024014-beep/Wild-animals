@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Wild Animals</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      background-color: #000;
+      color: #fff;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    header {
+      background-color: #006400;
+      padding: 30px;
+      text-align: center;
+      color: white;
+      box-shadow: 0 0 15px #00ff00;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 3em;
+      letter-spacing: 1px;
+    }
+
+    .container {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 30px;
+      padding: 40px 20px;
+    }
+
+    .card {
+      background-color: #013220;
+      border-radius: 15px;
+      padding: 20px;
+      width: 300px;
+      transition: transform 0.6s, box-shadow 0.4s;
+      box-shadow: 0 0 12px #00ff00;
+      perspective: 1000px;
+      transform-style: preserve-3d;
+    }
+
+    .card:hover {
+      transform: rotateY(10deg) rotateX(5deg) scale(1.05);
+      box-shadow: 0 0 20px #00ff88;
+    }
+
+    .card h2 {
+      color: #aaffaa;
+      border-bottom: 2px solid white;
+      padding-bottom: 10px;
+      margin-bottom: 10px;
+    }
+
+    .card p {
+      font-size: 0.95em;
+      line-height: 1.6;
+    }
+
+    footer {
+      background-color: #004d00;
+      text-align: center;
+      padding: 15px;
+      color: #ccc;
+      font-size: 0.9em;
+    }
+
+    @media (max-width: 700px) {
+      .card {
+        width: 90%;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>🐾 Wild Animals</h1>
+  </header>
+
+  <div class="container">
+    <div class="card">
+      <h2>🦁 Lion</h2>
+      <p>The lion is known as the king of the jungle. It is strong, fearless, and lives in prides. Lions communicate through roars and scent marking.</p>
+    </div>
+
+    <div class="card">
+      <h2>🐘 Elephant</h2>
+      <p>Elephants are intelligent and emotional animals. They live in herds, have strong memory, and use their trunks to communicate and gather food.</p>
+    </div>
+
+    <div class="card">
+      <h2>🐅 Tiger</h2>
+      <p>Tigers are solitary and powerful hunters. They mark their territory with scent and are known for their strength, stealth, and swimming abilities.</p>
+    </div>
+
+    <div class="card">
+      <h2>🐺 Wolf</h2>
+      <p>Wolves live in packs with a strong social hierarchy. They communicate through howls and body language and are highly cooperative hunters.</p>
+    </div>
+
+    <div class="card">
+      <h2>🦓 Zebra</h2>
+      <p>Zebras live in groups called harems and are known for their black and white stripes. They are social and use vocal sounds to alert others of danger.</p>
+    </div>
+
+    <div class="card">
+      <h2>🦍 Gorilla</h2>
+      <p>Gorillas are gentle giants and live in troops. They use gestures and sounds to communicate, and show deep emotional bonds with their families.</p>
+    </div>
+
+    <div class="card">
+      <h2>🦒 Giraffe</h2>
+      <p>Giraffes are the tallest land animals, using their long necks to reach high leaves. They are calm but can defend themselves with powerful kicks.</p>
+    </div>
+
+    <div class="card">
+      <h2>🐆 Leopard</h2>
+      <p>Leopards are stealthy predators that often hunt at night. They are solitary, strong climbers, and store food on trees to avoid scavengers.</p>
+    </div>
+  </div>
+
+  <footer>
+    &copy; 2025 WildLife World | Created by Kanan
+  </footer>
+
+</body>
+</html>
